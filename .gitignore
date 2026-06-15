@@ -1,6 +1,7 @@
 venv/
 .env
 data/raw/*.csv
+data/raw/*.txt
 data/processed/*.csv
 __pycache__/
 *.pyc
