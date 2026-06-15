@@ -175,6 +175,19 @@ Navigate to `notebooks/01_eda_and_kpis.ipynb` and run all cells.
 
 ---
 
+## Built With AI Assistance
+
+This project was developed in collaboration with **Claude Sonnet 4.6** (Anthropic)
+as an exercise in AI-guided development. I acted as the domain expert and technical
+reviewer — defining the business questions, validating every SQL query for logical
+correctness, catching labeling inconsistencies in window function usage, and verifying
+that all visualizations accurately represent the underlying data without distortion.
+
+The goal was to explore how a junior data analyst can leverage AI as a productivity
+tool while maintaining full analytical ownership and critical judgment over the output.
+
+---
+
 ## Author
 
 **Armando Aguilar**  
